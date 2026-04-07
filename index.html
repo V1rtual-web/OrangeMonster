@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Orange Monster</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Main Table Structure (6 columns x 4 rows) -->
+    <table class="main-table">
+        <!-- Row 1: Logo (3 cells) + Search (3 cells) -->
+        <tr>
+            <td colspan="3" class="logo-cell">
+                <a href="#">
+                    <img src="assets/og_Ms_logo.png" alt="Orange Monster Logo" class="logo-img">
+                </a>
+            </td>
+            <td colspan="3" class="search-cell">
+                <div class="search-wrapper">
+                    <div class="input-group">
+                        <input type="text" class="form-control" placeholder="搜索..." aria-label="搜索">
+                        <button class="btn btn-search" type="button">
+                            <i class="fas fa-search"></i>
+                        </button>
+                    </div>
+                </div>
+            </td>
+        </tr>
+
+        <!-- Row 2: Navigation Bar (6 cells merged) -->
+        <tr>
+            <td colspan="6" class="nav-cell">
+                <nav class="navbar navbar-expand-lg navbar-dark">
+                    <div class="container-fluid">
+                        <!-- Mobile Toggle Button -->
+                        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" 
+                                aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+                            <span class="navbar-toggler-icon"></span>
+                        </button>
+
+                        <!-- Navigation Menu -->
+                        <div class="collapse navbar-collapse" id="mainNavbar">
+                            <ul class="navbar-nav mx-auto">
+                                <!-- Home -->
+                                <li class="nav-item">
+                                    <a class="nav-link active" href="#">Home</a>
+                                </li>
+
+                                <!-- About Us with Dropdown -->
+                                <li class="nav-item dropdown">
+                                    <a class="nav-link dropdown-toggle" href="#" id="aboutDropdown" role="button" 
+                                       data-bs-toggle="dropdown" aria-expanded="false">
+                                        About Us
+                                    </a>
+                                    <ul class="dropdown-menu" aria-labelledby="aboutDropdown">
+                                        <li><a class="dropdown-item" href="#">公司简介</a></li>
+                                        <li><a class="dropdown-item" href="#">团队成员</a></li>
+                                        <li class="dropdown-submenu">
+                                            <a class="dropdown-item dropdown-toggle" href="#">企业文化</a>
+                                            <ul class="dropdown-menu">
+                                                <li><a class="dropdown-item" href="#">核心价值观</a></li>
+                                                <li><a class="dropdown-item" href="#">发展历程</a></li>
+                                                <li><a class="dropdown-item" href="#">荣誉资质</a></li>
+                                            </ul>
+                                        </li>
+                                    </ul>
+                                </li>
+
+                                <!-- Portfolio with Dropdown -->
+                                <li class="nav-item dropdown">
+                                    <a class="nav-link dropdown-toggle" href="#" id="portfolioDropdown" role="button" 
+                                       data-bs-toggle="dropdown" aria-expanded="false">
+                                        Portfolio
+                                    </a>
+                                    <ul class="dropdown-menu" aria-labelledby="portfolioDropdown">
+                                        <li><a class="dropdown-item" href="#">网页设计</a></li>
+                                        <li class="dropdown-submenu">
+                                            <a class="dropdown-item dropdown-toggle" href="#">移动应用</a>
+                                            <ul class="dropdown-menu">
+                                                <li><a class="dropdown-item" href="#">iOS 应用</a></li>
+                                                <li><a class="dropdown-item" href="#">Android 应用</a></li>
+                                                <li><a class="dropdown-item" href="#">跨平台应用</a></li>
+                                            </ul>
+                                        </li>
+                                        <li><a class="dropdown-item" href="#">品牌设计</a></li>
+                                    </ul>
+                                </li>
+
+                                <!-- Solutions with Dropdown -->
+                                <li class="nav-item dropdown">
+                                    <a class="nav-link dropdown-toggle" href="#" id="solutionsDropdown" role="button" 
+                                       data-bs-toggle="dropdown" aria-expanded="false">
+                                        Solutions
+                                    </a>
+                                    <ul class="dropdown-menu" aria-labelledby="solutionsDropdown">
+                                        <li><a class="dropdown-item" href="#">企业解决方案</a></li>
+                                        <li><a class="dropdown-item" href="#">电商解决方案</a></li>
+                                        <li class="dropdown-submenu">
+                                            <a class="dropdown-item dropdown-toggle" href="#">技术服务</a>
+                                            <ul class="dropdown-menu">
+                                                <li><a class="dropdown-item" href="#">云服务</a></li>
+                                                <li><a class="dropdown-item" href="#">数据分析</a></li>
+                                                <li><a class="dropdown-item" href="#">AI 解决方案</a></li>
+                                            </ul>
+                                        </li>
+                                    </ul>
+                                </li>
+
+                                <!-- Case Studies with Dropdown -->
+                                <li class="nav-item dropdown">
+                                    <a class="nav-link dropdown-toggle" href="#" id="caseDropdown" role="button" 
+                                       data-bs-toggle="dropdown" aria-expanded="false">
+                                        Case Studies
+                                    </a>
+                                    <ul class="dropdown-menu" aria-labelledby="caseDropdown">
+                                        <li><a class="dropdown-item" href="#">成功案例</a></li>
+                                        <li class="dropdown-submenu">
+                                            <a class="dropdown-item dropdown-toggle" href="#">行业案例</a>
+                                            <ul class="dropdown-menu">
+                                                <li><a class="dropdown-item" href="#">金融行业</a></li>
+                                                <li><a class="dropdown-item" href="#">教育行业</a></li>
+                                                <li><a class="dropdown-item" href="#">医疗行业</a></li>
+                                            </ul>
+                                        </li>
+                                        <li><a class="dropdown-item" href="#">客户评价</a></li>
+                                    </ul>
+                                </li>
+
+                                <!-- Get a Quote -->
+                                <li class="nav-item">
+                                    <a class="nav-link" href="#">Get a Quote!</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </nav>
+            </td>
+        </tr>
+
+        <!-- Row 3: Carousel (6 cells merged) -->
+        <tr>
+            <td colspan="6" class="carousel-cell">
+                <div id="mainCarousel" class="carousel slide" data-bs-ride="carousel">
+                    <!-- Indicators -->
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="0" class="active" 
+                                aria-current="true" aria-label="Slide 1"></button>
+                        <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="1" 
+                                aria-label="Slide 2"></button>
+                        <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="2" 
+                                aria-label="Slide 3"></button>
+                    </div>
+
+                    <!-- Carousel Items -->
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <div class="carousel-img-wrapper">
+                                <img src="assets/ogMs_banner.jpg" class="carousel-img" alt="Banner 1">
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <div class="carousel-img-wrapper">
+                                <img src="assets/ogMs_banner.jpg" class="carousel-img" alt="Banner 2">
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <div class="carousel-img-wrapper">
+                                <img src="assets/ogMs_banner.jpg" class="carousel-img" alt="Banner 3">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Previous Button -->
+                    <button class="carousel-control-prev" type="button" data-bs-target="#mainCarousel" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">上一个</span>
+                    </button>
+
+                    <!-- Next Button -->
+                    <button class="carousel-control-next" type="button" data-bs-target="#mainCarousel" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">下一个</span>
+                    </button>
+                </div>
+            </td>
+        </tr>
+
+        <!-- Row 4: Three Content Sections with spacing -->
+        <tr>
+            <td colspan="2" class="content-cell-wrapper">
+                <div class="content-cell-inner">
+                    <div class="content-box">
+                        <h3>Welcome to the Orange Monster</h3>
+                        <p>
+                            Cras et est ac orci convallis lacinia ut vitae Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Phasellus feugiat, lacus sed adipiscing venenatis, <span class="text-blue">est odio pharetra mi,</span> eu molestie orci urna id lacus. Pellentesque sollicitudin pulvinar est quis aliquam.
+                        </p>
+                        <p>
+                            Cras ac tellus justo, et tincidunt nibh. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. <span class="text-blue">Morbi porta vulputate</span> lorem, quis dignissim eros feugiat sit amet! Donec suscipit porttitor leo vel iaculis.
+                        </p>
+                        <p>
+                            Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Phasellus feugiat, lacus sed adipiscing venenatis, est odio pharetra mi, eu molestie orci urna id lacus. Pellentesque sollicitudin pulvinar est quis aliquam.
+                        </p>
+                        <button class="btn btn-primary">Click Me</button>
+                    </div>
+                </div>
+            </td>
+            <td colspan="2" class="content-cell-wrapper">
+                <div class="content-cell-inner">
+                    <div class="content-box-images">
+                        <div class="image-wrapper">
+                            <img src="assets/ogMs_feat1.png" alt="Feature 1" class="img-fluid">
+                        </div>
+                        <div class="image-wrapper">
+                            <img src="assets/ogMs_feat2.png" alt="Feature 2" class="img-fluid">
+                        </div>
+                    </div>
+                </div>
+            </td>
+            <td colspan="2" class="content-cell-wrapper">
+                <div class="content-cell-inner">
+                    <div class="content-box">
+                        <h3>Pellentesque habitant morbi</h3>
+                        <p>
+                            tristique senectus et netus et malesuada fames ac turpis egestas. Duis arcu enim, ultrices nec mollis commodo, <span class="text-blue">lobortis quis neque.</span> Duis consequat diam eu ipsum volutpat pulvinar. Quisque venenatis laoreet ligula vel ultrices.
+                        </p>
+                        <p>
+                            Aliquam quis eros elit, eget facilisis elit. Quisque sodales, nunc sed sodales blandit, metus justo gravida eros, at facilisis <span class="text-blue">lorem mi ac augue.</span> Nullam sed turpis orci, at dapibus metus.
+                        </p>
+                        <h3>Donec ornare volutpat molestie</h3>
+                        <p>
+                            Suspendisse sed venenatis ipsum. Aliquam erat volutpat. Etiam tortor urna, ultricies id ultrices id, faucibus sit amet urna.
+                        </p>
+                        <p>
+                            Mauris accumsan, nisi sit amet rhoncus euismod, velit enim <span class="text-blue">ullamcorper odio,</span> feugiat semper erat sapien sit amet justo. Fusce euismod dictum pretium. Sed venenatis felis eu ante feugiat pretium?
+                        </p>
+                        <p>
+                            Aliquam quis eros elit, eget facilisis elit. Quisque sodales, nunc sed sodales blandit, metus justo gravida eros, at facilisis lorem mi ac augue.
+                        </p>
+                    </div>
+                </div>
+            </td>
+        </tr>
+    </table>
+
+    <!-- Footer Table (6 columns x 2 rows) -->
+    <table class="footer-table">
+        <!-- Row 1: Links (columns 1-4), Twitter Box (column 5), and Image (column 6) - columns 5-6 rowspan 2 -->
+        <tr>
+            <td class="footer-link-cell">
+                <h4>About Us</h4>
+                <ul class="footer-links">
+                    <li><a href="#">dui vel eros vestibulum</a></li>
+                    <li><a href="#">Mauris lectus erat, iaculis</a></li>
+                </ul>
+            </td>
+            <td class="footer-link-cell">
+                <h4>Portfolio</h4>
+                <ul class="footer-links">
+                    <li><a href="#">dui vel eros vestibulum</a></li>
+                    <li><a href="#">Mauris lectus erat, iaculis</a></li>
+                    <li><a href="#">Mauris lectus erat, iaculis</a></li>
+                </ul>
+            </td>
+            <td class="footer-link-cell">
+                <h4>Solutions</h4>
+                <ul class="footer-links">
+                    <li><a href="#">dui vel eros vestibulum</a></li>
+                    <li><a href="#">Mauris lectus erat, iaculis</a></li>
+                    <li><a href="#">Mauris lectus erat, iaculis</a></li>
+                </ul>
+            </td>
+            <td class="footer-link-cell">
+                <h4>Case Studies</h4>
+                <ul class="footer-links">
+                    <li><a href="#">dui vel eros vestibulum</a></li>
+                    <li><a href="#">Mauris lectus erat, iaculis</a></li>
+                </ul>
+            </td>
+            <td rowspan="2" class="footer-twitter-cell">
+                <div class="twitter-box">
+                    <p class="twitter-content">
+                        <strong>@OrangeMonster</strong> Praesent non odio vitae sapien congue feugiat a id elit? In hac habitasse platea dictumst 7i miures ag0
+                    </p>
+                    <a href="#" class="twitter-link">Follow Us on Twitter</a>
+                </div>
+            </td>
+            <td rowspan="2" class="footer-image-cell">
+                <img src="assets/ogMs_eye.png" alt="Orange Monster Eye" class="footer-eye-img">
+            </td>
+        </tr>
+
+        <!-- Row 2: Copyright and Links (columns 1-4 merged) -->
+        <tr>
+            <td colspan="4" class="footer-bottom-info-cell">
+                <div class="footer-info-content">
+                    <p class="footer-copyright">
+                        Copyright 2011 @ orangemonster.com.au, Orange Monster Development Pty Ltd All Rights Reserved
+                    </p>
+                    <p class="footer-links-bottom">
+                        <a href="#">Contact Us</a> | <a href="#">Privacy Policy</a> | <a href="#">Get a Quote</a>
+                    </p>
+                </div>
+            </td>
+        </tr>
+    </table>
+
+    <!-- Bootstrap JS Bundle (includes Popper) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>

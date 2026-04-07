@@ -1,0 +1,558 @@
+/* 全局样式和背景 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-image: url('assets/ogMs_bg.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+}
+
+/* 主表格样式 - 6列布局 */
+.main-table {
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+    border-collapse: separate;
+    border-spacing: 0;
+    background-color: transparent;
+}
+
+.main-table td {
+    padding: 0;
+    vertical-align: top;
+}
+
+/* 添加行间距 */
+.main-table tr td {
+    padding-bottom: 15px;
+}
+
+.main-table tr:last-child td {
+    padding-bottom: 0;
+}
+
+/* Logo 单元格 */
+.logo-cell {
+    padding: 20px;
+    background-color: transparent;
+    text-align: center;
+    vertical-align: middle;
+}
+
+.logo-img {
+    max-height: 60px;
+    width: auto;
+}
+
+/* 搜索单元格 */
+.search-cell {
+    padding: 20px;
+    background-color: transparent;
+    text-align: center;
+    vertical-align: middle;
+}
+
+.search-wrapper {
+    display: inline-block;
+    max-width: 400px;
+    width: 100%;
+}
+
+.btn-search {
+    background-color: #ff6600;
+    border-color: #ff6600;
+    color: #fff;
+}
+
+.btn-search:hover {
+    background-color: #e55a00;
+    border-color: #e55a00;
+}
+
+/* 导航栏单元格 - 深灰色背景 */
+.nav-cell {
+    background-color: #2a2a2a;
+    padding: 0;
+}
+
+.navbar {
+    background-color: #2a2a2a !important;
+    margin: 0;
+    padding: 0.5rem 1rem;
+}
+
+.navbar-nav {
+    width: 100%;
+    justify-content: center;
+}
+
+.navbar-nav .nav-link {
+    color: #fff !important;
+    padding: 0.75rem 1.5rem;
+    transition: background-color 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover {
+    background-color: #ff6600;
+}
+
+.navbar-nav .nav-link.active {
+    background-color: #ff6600;
+}
+
+/* 下拉菜单样式 */
+.dropdown-menu {
+    background-color: #333;
+    border: none;
+}
+
+.dropdown-item {
+    color: #fff;
+    padding: 0.5rem 1.5rem;
+}
+
+.dropdown-item:hover {
+    background-color: #ff6600;
+    color: #fff;
+}
+
+/* 三级下拉菜单 */
+.dropdown-submenu {
+    position: relative;
+}
+
+.dropdown-submenu > .dropdown-menu {
+    top: 0;
+    left: 100%;
+    margin-top: -1px;
+    display: none;
+}
+
+.dropdown-submenu:hover > .dropdown-menu {
+    display: block;
+}
+
+.dropdown-submenu > .dropdown-toggle::after {
+    content: "\f105";
+    font-family: "Font Awesome 6 Free";
+    font-weight: 900;
+    border: none;
+    float: right;
+    margin-left: 0.5rem;
+}
+
+/* 轮播图单元格 */
+.carousel-cell {
+    padding: 20px 0;
+    background-color: transparent;
+    text-align: center;
+}
+
+#mainCarousel {
+    display: block;
+    position: relative;
+    max-width: 100%;
+    width: 100%;
+}
+
+.carousel-img-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 400px;
+}
+
+.carousel-img {
+    max-width: 100%;
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* 轮播控制按钮 - 紧贴图片两侧 */
+.carousel-control-prev,
+.carousel-control-next {
+    width: 60px;
+    height: 60px;
+    top: 50%;
+    transform: translateY(-50%);
+    opacity: 0.8;
+}
+
+.carousel-control-prev {
+    left: 0;
+}
+
+.carousel-control-next {
+    right: 0;
+}
+
+.carousel-control-prev:hover,
+.carousel-control-next:hover {
+    opacity: 1;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    background-color: rgba(255, 102, 0, 0.9);
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+}
+
+.carousel-indicators {
+    margin-bottom: 0;
+}
+
+.carousel-indicators button {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background-color: #ff6600;
+}
+
+/* 内容单元格包装器 - 创建间隙 */
+.content-cell-wrapper {
+    padding: 0 15px;
+    width: 33.33%;
+    vertical-align: top;
+}
+
+.content-cell-wrapper:first-child {
+    padding-left: 0;
+}
+
+.content-cell-wrapper:last-child {
+    padding-right: 0;
+}
+
+/* 内容单元格内部 - 统一高度 */
+.content-cell-inner {
+    padding: 30px;
+    background-color: rgba(50, 30, 20, 0.7);
+    border: 1px solid #000;
+    height: 100%;
+    min-height: 550px;
+}
+
+.content-box {
+    height: 100%;
+}
+
+.content-box h3 {
+    color: #ff6600;
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    text-align: left;
+}
+
+/* 第一个内容区域标题为白色 */
+tr:last-child td:first-child .content-box h3 {
+    color: #fff;
+}
+
+.content-box p {
+    color: #fff;
+    line-height: 1.6;
+    margin-bottom: 1rem;
+    text-align: left;
+}
+
+/* 蓝色文字样式 */
+.text-blue {
+    color: #007bff;
+}
+
+.content-box .btn-primary {
+    background-color: #007bff;
+    border-color: #007bff;
+    padding: 0.5rem 2rem;
+    display: block;
+    margin: 1rem 0 0 0;
+    text-align: left;
+    width: fit-content;
+}
+
+.content-box .btn-primary:hover {
+    background-color: #0056b3;
+    border-color: #0056b3;
+}
+
+/* 图片单元格样式 - 上下分割 */
+.content-box-images {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    min-height: 490px;
+}
+
+.image-wrapper {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 0;
+}
+
+.image-wrapper:first-child {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    padding-bottom: 20px;
+    margin-bottom: 10px;
+}
+
+.image-wrapper img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Footer Table 样式 - 2行6列 */
+.footer-table {
+    width: 100%;
+    margin: 30px 0 0 0;
+    border-collapse: collapse;
+    background: linear-gradient(to bottom, rgba(255, 140, 0, 0.85) 0%, rgba(255, 165, 0, 0.9) 100%);
+}
+
+.footer-table td {
+    padding: 30px;
+    vertical-align: top;
+    border: none;
+}
+
+/* Footer 链接单元格 */
+.footer-link-cell {
+    color: #000;
+    text-align: left;
+    width: 16.66%;
+}
+
+.footer-link-cell h4 {
+    color: #000;
+    font-size: 1.3rem;
+    margin-bottom: 1.2rem;
+    font-weight: bold;
+}
+
+.footer-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-links li {
+    margin-bottom: 0.7rem;
+}
+
+.footer-links a {
+    color: #000;
+    text-decoration: none;
+    transition: color 0.3s ease;
+    font-size: 0.95rem;
+}
+
+.footer-links a:hover {
+    color: #fff;
+    text-decoration: underline;
+}
+
+/* Footer 图片单元格 */
+.footer-image-cell {
+    text-align: center;
+    vertical-align: middle;
+    background-color: transparent;
+    border: none;
+    width: 16.66%;
+}
+
+.footer-eye-img {
+    max-width: 100%;
+    height: auto;
+    max-height: 250px;
+}
+
+/* Footer Twitter 对话框单元格 */
+.footer-twitter-cell {
+    width: 16.66%;
+    padding: 30px 20px;
+    vertical-align: middle;
+}
+
+.twitter-box {
+    background-color: rgba(255, 255, 255, 0.9);
+    border: 2px solid #000;
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.twitter-content {
+    color: #000;
+    font-size: 0.9rem;
+    line-height: 1.5;
+    margin-bottom: 1rem;
+}
+
+.twitter-content strong {
+    color: #1da1f2;
+    font-weight: bold;
+}
+
+.twitter-link {
+    color: #1da1f2;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 0.95rem;
+    display: inline-block;
+}
+
+.twitter-link:hover {
+    text-decoration: underline;
+}
+
+/* Footer 底部信息单元格 */
+.footer-bottom-info-cell {
+    padding: 20px 30px;
+    background-color: transparent;
+}
+
+.footer-info-content {
+    text-align: left;
+}
+
+.footer-copyright {
+    color: #000;
+    font-size: 0.85rem;
+    margin-bottom: 0.5rem;
+}
+
+.footer-links-bottom {
+    color: #000;
+    font-size: 0.85rem;
+    margin: 0;
+}
+
+.footer-links-bottom a {
+    color: #000;
+    text-decoration: none;
+    margin: 0 10px;
+    transition: color 0.3s ease;
+    font-weight: 500;
+}
+
+.footer-links-bottom a:first-child {
+    margin-left: 0;
+}
+
+.footer-links-bottom a:hover {
+    color: #fff;
+    text-decoration: underline;
+}
+
+/* 响应式设计 - 平板 */
+@media (max-width: 991.98px) {
+    .main-table {
+        display: block;
+    }
+    
+    .main-table tr,
+    .main-table td {
+        display: block;
+        width: 100% !important;
+    }
+    
+    .content-cell-wrapper {
+        padding: 0 0 15px 0 !important;
+        width: 100% !important;
+    }
+    
+    .logo-cell,
+    .search-cell {
+        text-align: center;
+    }
+    
+    .search-wrapper {
+        max-width: 100%;
+    }
+    
+    /* 移动端三级菜单 */
+    .dropdown-submenu > .dropdown-menu {
+        position: static;
+        left: 0;
+        margin-left: 1rem;
+        box-shadow: none;
+        border-left: 2px solid #ff6600;
+        display: none;
+    }
+    
+    .dropdown-submenu > .dropdown-toggle::after {
+        transform: rotate(0deg);
+    }
+    
+    /* 移动端轮播控制按钮 */
+    .carousel-control-prev,
+    .carousel-control-next {
+        width: 50px;
+        height: 50px;
+    }
+    
+    .carousel-control-prev-icon,
+    .carousel-control-next-icon {
+        width: 40px;
+        height: 40px;
+    }
+    
+    /* 移动端页脚 */
+    .footer-table {
+        display: block;
+    }
+    
+    .footer-table tr,
+    .footer-table td {
+        display: block;
+        width: 100% !important;
+    }
+    
+    .footer-links-container {
+        flex-direction: column;
+        gap: 20px;
+    }
+    
+    .footer-image-cell {
+        text-align: center;
+        margin: 20px 0;
+    }
+}
+
+/* 响应式设计 - 手机 */
+@media (max-width: 576px) {
+    .logo-img {
+        max-height: 40px;
+    }
+    
+    .carousel-img-wrapper {
+        min-height: 200px;
+    }
+    
+    .content-cell-inner {
+        padding: 15px;
+    }
+    
+    .content-box h3 {
+        font-size: 1.2rem;
+    }
+    
+    .content-box p {
+        font-size: 0.9rem;
+    }
+}
